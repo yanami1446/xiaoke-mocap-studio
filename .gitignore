@@ -1,0 +1,22 @@
+# Dependencies & build outputs
+node_modules/
+dist/
+coverage/
+exports/
+.wrangler/
+.env
+.env.*
+*.local
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+
+# Archives & recorded media
+*.zip
+*.mp4
+*.mov
+*.webm

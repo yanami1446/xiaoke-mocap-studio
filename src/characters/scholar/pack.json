@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "id": "scholar",
+  "creator": {
+    "name": "南方科技大学学生新闻社 (SUSTech Student News Agency)"
+  },
+  "order": 0,
+  "accent": "#E88A2E",
+  "assetBase": "./characters/scholar",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png",
+      "parts/face_base.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.06,
+      "offsetY": 3.5
+    }
+  },
+  "license": "CC-BY-NC-4.0 (SUSTech Student News Agency, Non-Commercial)",
+  "i18n": {
+    "zh-CN": {
+      "name": "SUSTech 南小科",
+      "studioTitle": "SUSTech 南小科 2.7 Live2D Studio",
+      "tagline": "南小科 2.7 · 57 层精细正脸 + 实时眼型切换 + OBS 透明直出",
+      "featureHint": "严格 0° 正脸对称 + 独立服装一键脱穿白大褂、固定腰带与独立蝴蝶结物理、整体胸部物理、面捕实时眼睛切换（正常/星星眼/闭眼/> <）、灵动皱眉撇嘴与手臂初始角度调节",
+      "keywords": "SUSTech 南小科 南方科技大学 白大褂 呆毛 custom live2d"
+    },
+    "zh-TW": {
+      "name": "SUSTech 南小科",
+      "studioTitle": "SUSTech 南小科 2.7 Live2D Studio",
+      "tagline": "南小科 2.7 · 57 層精細正臉 + 即時眼型切換 + OBS 透明直出",
+      "featureHint": "白大褂與橙色捲呆毛：果凍眼高光、星星眼、AIUEO口型、固定盤髮與柔順髮絲物理",
+      "keywords": "SUSTech 南小科 南方科技大學 白大褂 呆毛 custom live2d"
+    },
+    "en": {
+      "name": "SUSTech Xiaoke",
+      "studioTitle": "SUSTech Xiaoke 2.7 Studio",
+      "tagline": "Xiaoke 2.7 · 57-Layer Frontal Rig + Live Eye Modes + OBS Mirror",
+      "featureHint": "Lab coat & orange ahoge: jelly eyes, starry overlay, AIUEO lip sync, fixed temple braids & silky hair physics",
+      "keywords": "SUSTech Xiaoke lab coat ahoge custom live2d"
+    },
+    "ja": {
+      "name": "SUSTech 南小科",
+      "studioTitle": "SUSTech 南小科 Studio",
+      "tagline": "カスタムモデル · 42パーツ",
+      "featureHint": "白衣とオレンジのアホ毛：ぷるぷる瞳・星目・リップシンク・固定おさげ＆しなやか髪物理対応",
+      "keywords": "SUSTech 南小科 lab coat ahoge custom live2d"
+    },
+    "ko": {
+      "name": "SUSTech 南小科",
+      "studioTitle": "SUSTech 南小科 Studio",
+      "tagline": "커스텀 모델 · 42파츠",
+      "featureHint": "흰 가운과 오렌지 바보털: 젤리 눈, 별눈, 립싱크, 고정 땋은머리 및 부드러운 머리카락 물리 지원",
+      "keywords": "SUSTech 南小科 lab coat ahoge custom live2d"
+    }
+  }
+}

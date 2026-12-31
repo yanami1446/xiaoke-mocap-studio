@@ -1,0 +1,21 @@
+{
+  "name": "SUSTech 南小科 2.7 本地 Web 动捕工作室",
+  "short_name": "南小科 2.7",
+  "description": "SUSTech 南小科 2.7 离线 WebGL2 动捕工作室与 OBS 透明直出（基于 LangCore Live2D Studio 二次开发）",
+  "start_url": "./?char=scholar",
+  "scope": "./",
+  "id": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui", "browser"],
+  "orientation": "any",
+  "background_color": "#f4f6fb",
+  "theme_color": "#2557d6",
+  "icons": [
+    {
+      "src": "./characters/scholar/avatar.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
