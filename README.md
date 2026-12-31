@@ -7,13 +7,13 @@
 
 ## 一、核心特性
 
-- **57 层严格 0° 正脸精细拆件**：独立发丝、果冻眼、暖珊瑚粉多口型、素体、衬衫、裙子、围裙、分离式腰带+可动蝴蝶结、白大褂内外层及无缝双臂，支持**一键脱/穿白大褂（`A`）**。
-- **全离线本地面捕 & 语音口型**：内置离线 MediaPipe FaceLandmarker（WASM + 模型），支持电脑摄像头实时面捕、麦克风平滑音量口型、以及局域网 iPhone VTube Studio UDP 面捕接入。
+- **57 层正脸精细拆件**
+- **全离线本地面捕 & 语音口型**
 - **面捕实时操控**：
   - 独立 4 态眼型切换：**正常 / 星星眼 / 闭眼 / `> <`**（实时面捕期间可随时切换，眉毛与说话口型照常追踪）。
   - 8 组快捷表情与 8 组内置可爱动作（说话时自动保留口型）。
   - 增强皱眉/撇嘴识别灵敏度、手臂初始角度滑块（`-28° ~ +32°`）。
-- **青白三栏桌面工作室（DeskStudio）**：支持 `3:4` / `16:9` / `1:1` 构图、多色预览底、透明 PNG 截帧（`P`）、WebM 透明通道 / MP4 实色录制（`R`）、以及 4 标签模型调校面板（`T`：物理 / 参数 / 图层 / 本地语音）。
+- **桌面工作室（DeskStudio）**：支持 `3:4` / `16:9` / `1:1` 构图、多色预览底、透明 PNG 截帧（`P`）、WebM 透明通道 / MP4 实色录制（`R`）、以及 4 标签模型调校面板（`T`：物理 / 参数 / 图层 / 本地语音）。
 - **零依赖 OBS 透明背景直出**：内置轻量 Windows `.NET Framework 4.8` 本地服务 [`studio/NxObs27.cs`](./studio/NxObs27.cs)，支持切后台持续推流，免绿幕抠像。
 
 ---
@@ -75,5 +75,5 @@ npm run dev
 本仓库采用**代码与角色资产分离**的双重许可，详见 [`ASSETS_LICENSE.md`](./ASSETS_LICENSE.md)：
 
 1. **源代码（[`LICENSE`](./LICENSE)）**：遵循 **`AGPL-3.0-only`**，基于 [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) 二次开发并公开完整对应源码。
-2. **角色美术资产（`public/characters/scholar/**`、`public/desk/looks/**`）**：版权归 **南方科技大学学生新闻社（SUSTech Student News Agency）** 所有，基准正视图由 Google Gemini（Nano Banana 3）生成，遵循 **`CC BY-NC 4.0`**，**仅限非商业使用，严禁商用**。
+2. **角色美术资产（`public/characters/scholar/**`、`public/desk/looks/**`）**：南小科形象版权归 **南方科技大学学生新闻社（SUSTech Student News Agency）** 所有，基准正视图由 Google Gemini（Nano Banana 3）生成，遵循 **`CC BY-NC 4.0`**，**仅限非商业使用，严禁商用**。
 3. **第三方依赖**：MediaPipe Tasks Vision 与离线模型（`public/mediapipe/**`）采用 **Apache-2.0**；其余前端依赖许可见 [`THIRD_PARTY_LICENSES/`](./THIRD_PARTY_LICENSES/)。
