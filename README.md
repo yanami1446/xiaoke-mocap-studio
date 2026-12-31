@@ -4,6 +4,7 @@
 > 由 **南方科技大学学生新闻社（SUSTech Student News Agency）** 基于开源项目 [LangCore Live2D Studio](https://github.com/Misakago/langcore-live2d-studio)（`AGPL-3.0-only`）二次开发。
 
 ---
+<img width="1851" height="966" alt="image" src="https://github.com/user-attachments/assets/3e6549bf-2de9-4703-92a3-e2f23e265a2c" />
 
 ## 一、核心特性
 
