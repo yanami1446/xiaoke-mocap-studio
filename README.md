@@ -1,8 +1,8 @@
 # SUSTech 南小科 2.7 · 本地 Web 动捕工作室
 
 > 零 Cubism SDK、全离线 2D WebGL2 动捕工作台 + OBS 60 FPS 透明源直出  
-> 由 **南方科技大学学生新闻社（SUSTech Student News Agency）** 基于开源项目 [LangCore Live2D Studio](https://github.com/Misakago/langcore-live2d-studio)（`AGPL-3.0-only`）二次开发。
-
+> 由 **南方科技大学学生新闻社（SUSTech Student News Agency）** (当然少不了勤勤恳恳的哈基米)基于开源项目 [LangCore Live2D Studio](https://github.com/Misakago/langcore-live2d-studio)（`AGPL-3.0-only`）二次开发。
+> 本土木天师计算机基础近乎棍木，纯swarm it开发，石山之处请多多海涵。也希望新闻社同学和南小科工作室的同学有机会帮忙多多优化
 ---
 <img width="1851" height="966" alt="image" src="https://github.com/user-attachments/assets/3e6549bf-2de9-4703-92a3-e2f23e265a2c" />
 
